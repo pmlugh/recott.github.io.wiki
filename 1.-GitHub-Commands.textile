@@ -23,7 +23,7 @@ Type `help name' to find out more about the function `name'.
 Use `info bash' to find out more about the shell in general.
 Use `man -k' or `info' to find out more about commands not in this list.
 
-A star (*) next to a name means that the command is disabled.
+<pre><code>A star (*) next to a name means that the command is disabled.
 
  job_spec [&]                                                   history [-c] [-d offset] [n] or history -anrw [filename] or>
  (( expression ))                                               if COMMANDS; then COMMANDS; [ elif COMMANDS; then COMMANDS;>
@@ -63,4 +63,6 @@ A star (*) next to a name means that the command is disabled.
  getopts optstring name [arg ...]                               wait [-fn] [-p var] [id ...]
  hash [-lr] [-p pathname] [-dt] [name ...]                      while COMMANDS; do COMMANDS-2; done
  help [-dms] [pattern ...]                                      { COMMANDS ; }
+
+</code></pre>
 
