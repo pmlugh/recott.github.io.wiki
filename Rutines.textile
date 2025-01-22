@@ -1,6 +1,8 @@
-....
+- Rutina para mapear imágenes en un excel 
+1. Sobre el archivo de excel abrir VB pegar código y ejecutar rutina
+2. Las almacenara en una carpeta local
 
-Sub ExtraerTodasLasImagenesPosibles()
+<pre><code>Sub ExtraerTodasLasImagenesPosibles()
     Dim ws As Worksheet
     Dim shp As Shape
     Dim pic As Picture
@@ -76,3 +78,6 @@ Sub ExtraerTodasLasImagenesPosibles()
            "Si aún faltan imágenes, por favor revise la hoja activa " & _
            "para verificar el tipo de objetos que no se extrajeron."
 End Sub
+
+</code></pre>
+
