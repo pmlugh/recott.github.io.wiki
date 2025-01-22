@@ -1,6 +1,26 @@
 - GitHub documentation
+0. Actualizar Repo GIT
 1. Comandos básicos para operar.
 2. Comandos generales.
+
+Lenovo NOMBREDELEQUIPO MINGW64 /c/github
+$ cd recott.github.io
+
+Lenovo NOMBREDELEQUIPO MINGW64 /c/github/recott.github.io (main)
+$ git pull https://github.com/pmlugh/recott.github.io
+remote: Enumerating objects: 15, done.
+remote: Counting objects: 100% (15/15), done.
+remote: Compressing objects: 100% (12/12), done.
+remote: Total 12 (delta 6), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (12/12), 3.39 KiB | 55.00 KiB/s, done.
+From https://github.com/pmlugh/recott.github.io
+ * branch            HEAD       -> FETCH_HEAD
+Updating 8adde02..d03eab2
+Fast-forward
+ docs/index.html | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+Lenovo NOMBREDELEQUIPO MINGW64 /c/github/recott.github.io (main)
 
 …or create a new repository on the command line
 * echo "# recott.github.io" >> README.md
