@@ -1,0 +1,24 @@
+Organización de la Carpeta del Proyecto
+Es una buena práctica tener una estructura de carpetas bien organizada. Aquí te dejo una sugerencia de cómo estructurar tu proyecto:
+
+mi_proyecto/
+│
+├── front/
+│   ├── index.html
+│   ├── styles.css
+│   └── scripts.js
+│
+├── back/
+│   ├── app.js
+│   └── package.json
+│
+├── public/
+│   ├── css/
+│   │   └── styles.css
+│   ├── js/
+│   │   └── scripts.js
+│   └── index.html
+│
+└── data/
+    └── database/
+        └── mysql_data/
