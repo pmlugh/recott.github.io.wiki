@@ -7,6 +7,8 @@ Verificación de Node.js configurado correctamente, sigue estos pasos:
 > > node -v
 Esto mostrará la versión de Node.js instalada (por ejemplo, v16.17.0). Si el comando no funciona, significa que Node.js no está correctamente instalado o que no está agregado a la variable PATH.
 
+***
+
 Verifica la instalación de npm:
 1. Escribe el siguiente comando y presiona Enter:
 > > bash
