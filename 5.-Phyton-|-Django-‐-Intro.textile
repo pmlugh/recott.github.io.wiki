@@ -13,3 +13,12 @@ Importante: En la primera ventana, marca la opción "Add Python to PATH" para qu
 Selecciona "Install Now" y espera a que se complete la instalación.
 
 Al finalizar, puedes seleccionar "Disable path length limit" si te lo sugiere, esto facilita la ejecución de scripts largos.
+
+3. Verificar la instalación
+Abre la terminal o línea de comandos (en Windows, presiona Win + R, escribe cmd y presiona Enter).
+
+Escribe el siguiente comando y presiona Enter:
+
+bash
+python --version
+Si todo está bien, deberías ver la versión de Python que instalaste.
